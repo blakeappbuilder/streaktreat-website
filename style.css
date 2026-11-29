@@ -1,14 +1,58 @@
-:root { color-scheme: light dark; --indigo: #5466ff; --purple: #a84df5; }
+/* Onday's website (step B3): the brand kit's colours (Shared/DesignTokens.swift), light and dark. */
+:root {
+  color-scheme: light dark;
+  --background: #F7F3E9; --surface: #FFFFFF; --raised: #F1F5FA;
+  --text: #0F2347; --text-secondary: #4B5B71; --separator: #D2DBE4;
+  --primary: #1859B8; --secondary: #237B78; --on-primary: #FFFFFF;
+  --logo-blue: #2F7EEA; --coral: #C96547;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #101A2A; --surface: #192638; --raised: #22334A;
+    --text: #F7F3E9; --text-secondary: #B8C8DB; --separator: #40516A;
+    --primary: #8AB9FF; --secondary: #80D2CA; --on-primary: #0D1E3A;
+    --coral: #E99472;
+  }
+}
 * { box-sizing: border-box; }
-body { margin: 0; font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-       background: #f2f2f7; color: #1c1c1e; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
-@media (prefers-color-scheme: dark) { body { background: #000; color: #f2f2f7; } .card { background: #1c1c1e; } }
-.card { background: #fff; border-radius: 24px; padding: 36px 28px; max-width: 460px; width: 100%; text-align: center;
-        box-shadow: 0 10px 40px rgba(84, 102, 255, 0.12); }
-.logo { width: 76px; height: 76px; border-radius: 50%; margin: 0 auto 18px; display: flex; align-items: center; justify-content: center;
-        background: linear-gradient(135deg, var(--indigo), var(--purple)); color: #fff; font-size: 38px; }
-h1 { font-size: 26px; margin: 0 0 8px; }
-p { color: #8e8e93; margin: 0 0 16px; }
-.button { display: inline-block; margin-top: 8px; padding: 14px 28px; border-radius: 14px; color: #fff; font-weight: 600; text-decoration: none;
-          background: linear-gradient(135deg, var(--indigo), var(--purple)); }
-small { display: block; margin-top: 22px; color: #8e8e93; font-size: 13px; }
+body {
+  margin: 0; font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  background: var(--background); color: var(--text); -webkit-font-smoothing: antialiased;
+}
+a { color: var(--primary); }
+
+/* Small pages (link fallbacks, 404): one centred card. */
+body.centered { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+.card {
+  background: var(--surface); border-radius: 24px; padding: 36px 28px; max-width: 460px; width: 100%; text-align: center;
+  box-shadow: 0 10px 40px rgba(15, 35, 71, 0.08);
+}
+.card .mark { width: 64px; height: 64px; margin: 0 auto 20px; display: block; }
+h1 { font-size: 26px; line-height: 1.2; margin: 0 0 10px; letter-spacing: -0.02em; }
+p { color: var(--text-secondary); margin: 0 0 16px; }
+.button {
+  display: inline-block; margin-top: 8px; padding: 14px 28px; border-radius: 14px; color: var(--on-primary);
+  font-weight: 600; text-decoration: none; background: var(--primary);
+}
+small { display: block; margin-top: 22px; color: var(--text-secondary); font-size: 13px; }
+
+/* The homepage. */
+.page { max-width: 980px; margin: 0 auto; padding: 32px 24px 48px; }
+.brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 26px; color: var(--logo-blue);
+         text-decoration: none; letter-spacing: -0.02em; }
+.brand img { width: 34px; height: 34px; }
+.hero { padding: 72px 0 56px; max-width: 700px; }
+.hero h1 { font-size: clamp(36px, 6vw, 56px); line-height: 1.08; margin-bottom: 18px; }
+.hero p { font-size: 20px; }
+.badge { display: inline-block; margin-top: 12px; padding: 10px 18px; border-radius: 999px; background: var(--raised);
+         color: var(--text); font-weight: 600; font-size: 15px; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.feature { background: var(--surface); border-radius: 20px; padding: 24px; }
+.feature h2 { font-size: 19px; margin: 0 0 6px; letter-spacing: -0.01em; }
+.feature p { margin: 0; font-size: 16px; }
+.dot { width: 12px; height: 12px; border-radius: 50%; background: var(--primary); display: inline-block; margin-bottom: 14px; }
+.dot.green { background: var(--secondary); } .dot.coral { background: var(--coral); } .dot.blue { background: var(--logo-blue); }
+.promise { margin-top: 40px; padding: 24px; border-radius: 20px; border: 1px solid var(--separator); }
+.promise h2 { font-size: 19px; margin: 0 0 6px; }
+.promise p { margin: 0; }
+footer { margin-top: 48px; color: var(--text-secondary); font-size: 14px; }
