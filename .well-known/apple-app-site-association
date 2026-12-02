@@ -2,15 +2,31 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["YZ49AVC79K.com.streaktreat.app"],
+        "appIDs": [
+          "YZ49AVC79K.com.streaktreat.app"
+        ],
         "components": [
-          { "/": "/auth/*", "comment": "Links in Onday emails: confirm, reset password, change email" },
-          { "/": "/share", "#": "*", "comment": "Shared workouts and plans (the workout is in the # part)" }
+          {
+            "/": "/auth/*",
+            "comment": "Links in Onday emails: confirm, reset password, change email"
+          },
+          {
+            "/": "/share",
+            "#": "*",
+            "comment": "Shared workouts and plans (the workout is in the # part)"
+          },
+          {
+            "/": "/invite",
+            "#": "*",
+            "comment": "Friend invites (the code is in the # part)"
+          }
         ]
       }
     ]
   },
   "webcredentials": {
-    "apps": ["YZ49AVC79K.com.streaktreat.app"]
+    "apps": [
+      "YZ49AVC79K.com.streaktreat.app"
+    ]
   }
 }
