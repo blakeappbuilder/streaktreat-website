@@ -1,6 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /auth/
-Disallow: /share/
-
-Sitemap: https://getonday.com/sitemap.xml

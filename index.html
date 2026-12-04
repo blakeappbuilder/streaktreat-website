@@ -3,273 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Onday: Your goal, turned into a plan you actually keep</title>
-<meta name="description" content="Onday builds your training, food, sleep and daily habits around one goal, then makes showing up feel good. Coming soon to iPhone.">
-<link rel="canonical" href="https://getonday.com/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Onday">
-<meta property="og:title" content="Onday: Your goal, turned into a plan you actually keep">
-<meta property="og:description" content="Onday builds your training, food, sleep and daily habits around one goal, then makes showing up feel good. Coming soon to iPhone.">
-<meta property="og:url" content="https://getonday.com/">
-<meta property="og:image" content="https://getonday.com/img/og/home.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<title>Orza: Fitness Routine Builder</title>
+<meta name="description" content="Turn your fitness goal into a complete plan, then make every day a game you want to win.">
+<meta property="og:title" content="Orza: Fitness Routine Builder">
+<meta property="og:description" content="Good days add up. Your goal, turned into a plan for food, training, sleep and recovery.">
+<meta property="og:image" content="https://getorza.app/img/share.png">
+<meta property="og:url" content="https://getorza.app/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Onday: Your goal, turned into a plan you actually keep">
-<meta name="twitter:description" content="Onday builds your training, food, sleep and daily habits around one goal, then makes showing up feel good. Coming soon to iPhone.">
-<meta name="twitter:image" content="https://getonday.com/img/og/home.jpg">
-<!-- Smart App Banner: set CONFIG['app_store_id'] in scripts/build-website.py at launch. -->
-<meta name="theme-color" content="#0B1320">
+<meta name="theme-color" content="#F7F3E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101A2A" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://getonday.com/#org", "name": "Onday", "legalName": "JIBE Co.", "url": "https://getonday.com/", "logo": "https://getonday.com/apple-touch-icon.png", "email": "support@getonday.com"}, {"@type": "WebSite", "name": "Onday", "url": "https://getonday.com/", "publisher": {"@id": "https://getonday.com/#org"}}, {"@type": "SoftwareApplication", "name": "Onday: Fitness Routine Builder", "operatingSystem": "iOS", "applicationCategory": "HealthApplication", "description": "Onday builds your training, food, sleep and daily habits around one goal, then makes showing up feel good. Coming soon to iPhone.", "publisher": {"@id": "https://getonday.com/#org"}, "url": "https://getonday.com/"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When does Onday launch?", "acceptedAnswer": {"@type": "Answer", "text": "Soon on the App Store for iPhone, with an Apple Watch app. Join the launch list and we'll email you on the day."}}, {"@type": "Question", "name": "Do I need Premium?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your plan, daily checklist, streaks, logging and reminders are free. Premium adds smarter coaching, trends and extras."}}, {"@type": "Question", "name": "Is it safe?", "acceptedAnswer": {"@type": "Answer", "text": "Plans keep a safe calorie floor and never aim to lose more than 1% of your body weight a week. A short health check switches risky advice off, and Onday never recommends or doses prescription drugs."}}, {"@type": "Question", "name": "What happens to my health data?", "acceptedAnswer": {"@type": "Answer", "text": "Apple Health readings stay on your iPhone. We never sell your data or show ads. You can export or delete everything from Settings."}}, {"@type": "Question", "name": "Does it work without an account?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. An account is optional and only needed to sync between devices or restore your data."}}]}]}</script>
-<!-- Visitor counts: none yet (no cookies, no trackers). A privacy-friendly, cookie-free counter can go here later,
-     after the privacy policy says so. -->
 </head>
-<body class="site">
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="wrap">
-    <a class="logo" href="/" aria-label="Onday home"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="10" fill="none" stroke="#2F7EEA" stroke-width="5.6"/><path d="M14 4 A10 10 0 0 1 24 14" fill="none" stroke="#E99472" stroke-width="5.6"/></svg><span>Onday</span></a>
-    <nav class="navlinks" aria-label="Main">
-      <a class="hide-sm" href="/features/">Features</a>
-      <a class="hide-sm" href="/pricing/">Pricing</a>
-      <a class="hide-sm" href="/learn/">Learn</a>
-      <a class="hide-sm" href="/support/">Support</a>
-      <a class="btn btn-light" href="/#join">Join the launch list</a>
-    </nav>
-  </div>
-</header>
-<main id="main">
-<section class="hero" aria-labelledby="hero-title">
-  <div class="wrap row">
-    <div class="grow">
-      <div class="pill">COMING SOON TO IPHONE</div>
-      <h1 id="hero-title" class="h-xl">Your goal, turned into a plan you actually keep.</h1>
-      <p class="lead">Onday builds your training, food, sleep and daily habits around one goal, then makes showing up feel good: a ring to close, a streak to protect, rewards you choose.</p>
-      <form class="join" id="join" action="https://rcbhvyffuuwjjdtwzonv.supabase.co/functions/v1/waitlist-signup" method="post" data-join novalidate>
-  <label class="sr-only" for="join-email">Email address</label>
-  <input id="join-email" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="you@example.com">
-  <div class="hp" aria-hidden="true"><label for="join-company">Leave this empty</label><input id="join-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
-  <button class="btn btn-blue" type="submit">Get early access</button>
-</form>
-<div class="join-status ok" role="status" hidden>
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-  <span>You're on the list. We'll email you the day Onday launches.</span>
+<body>
+<div class="page">
+  <a class="brand" href="/"><img src="/img/mark.svg" alt="">Orza</a>
+
+  <section class="hero">
+    <h1>Good days add up.</h1>
+    <p>Tell Orza what you want: lose fat, build muscle, get fitter. It builds your plan for food, training, sleep and recovery, then turns each day into a checklist that earns points, streaks and treats you choose.</p>
+    <span class="badge">Coming soon to the App Store</span>
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <span class="dot"></span>
+      <h2>A plan built around you</h2>
+      <p>Calories and protein, training days that fit your week, sleep and recovery, with safe limits built in.</p>
+    </div>
+    <div class="feature">
+      <span class="dot green"></span>
+      <h2>Every day counts</h2>
+      <p>Reach 80% of your day to keep your streak. See your week at a glance, with a grade and what went well.</p>
+    </div>
+    <div class="feature">
+      <span class="dot blue"></span>
+      <h2>Track it all in one place</h2>
+      <p>Workouts with rest timers and records, your supplements, body measurements, sleep and progress photos.</p>
+    </div>
+    <div class="feature">
+      <span class="dot coral"></span>
+      <h2>Treat yourself</h2>
+      <p>Good days earn Orza points. Spend them on rewards you pick, from new running shoes to a massage.</p>
+    </div>
+  </section>
+
+  <section class="promise">
+    <h2>Your data stays yours</h2>
+    <p>No ads, and your health data is never sold. Accounts are optional: Orza works fully on your iPhone.</p>
+  </section>
+
+  <footer><a href="/support/">Help and support</a> · <a href="mailto:support@getorza.app">support@getorza.app</a> · © 2026 Orza</footer>
 </div>
-<div class="join-status err" role="alert" hidden><span></span></div>
-      <div class="fine">
-        <span>No spam. One email at launch.</span>
-        <span aria-hidden="true">·</span>
-        <span>Free to start · Premium optional</span>
-        <span aria-hidden="true">·</span>
-                <a href="/launch-list-privacy/">How we use your email</a>
-                      </div>
-    </div>
-    <div class="grow hero-art">
-      <div class="glow" aria-hidden="true"></div>
-      <div class="phone"><img src="/img/shots/1-today.jpg" alt="Onday&#x27;s Today screen: 96% of the day done, a 2-day streak, a countdown to a beach trip and a sleep check-in" width="600" height="1304" loading="lazy" decoding="async"></div>
-    </div>
-  </div>
-</section>
-
-<section class="strip" aria-label="At a glance">
-  <div class="wrap">
-        <span>Plans for fat loss, muscle and fitness</span>
-    <span>Built for iPhone and Apple Watch</span>
-    <span>Works with Apple Health</span>
-  </div>
-</section>
-
-<section class="section" style="padding-bottom:64px" aria-labelledby="how-title">
-  <div class="wrap stack" style="gap:48px">
-    <div class="stack" style="max-width:720px;gap:14px">
-      <div class="eyebrow">How it works</div>
-      <h2 id="how-title" class="h-lg">Three minutes to a plan. Every day after, one ring.</h2>
-    </div>
-    <div class="grid3">
-      <div class="tile">
-        <div class="step-no">01</div>
-        <h3>Tell it your goal</h3>
-        <p>Lose fat, build muscle, get fitter or train for a date. A short health check keeps the plan safe for you.</p>
-      </div>
-      <div class="tile">
-        <div class="step-no">02</div>
-        <h3>Get the whole plan</h3>
-        <p>Workouts for your gym and schedule, calorie and protein targets, sleep and recovery, and the habits that hold it together.</p>
-      </div>
-      <div class="tile">
-        <div class="step-no">03</div>
-        <h3>Close your ring</h3>
-        <p>Tick off the day. Hit 80% and your streak keeps going. Points add up to treats you pick yourself.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="features" class="section" style="padding-top:64px" aria-label="Features">
-  <div class="wrap features">
-    <div class="row">
-      <div class="grow stack">
-        <div class="eyebrow">Training</div>
-        <h2 class="h-md">A coach in your pocket for every set.</h2>
-        <p class="body-lg">Sessions built for your equipment. Weight and reps suggested for every set, a rest timer on your Lock Screen and Apple Watch, and records that update themselves.</p>
-        <ul class="ticks">
-          <li>Over 250 exercises, with how-tos</li>
-          <li>Snap a machine's weight stack to load its weights</li>
-          <li>Live heart rate from Apple Watch or a chest strap</li>
-        </ul>
-      </div>
-      <div class="grow shot-panel tint-blue"><div class="phone sm"><img src="/img/shots/5-workout.jpg" alt="The Workout tab: this week&#x27;s workouts, the next session and recent records" width="600" height="1304" loading="lazy" decoding="async"></div></div>
-    </div>
-
-    <div class="row reverse">
-      <div class="grow stack">
-        <div class="eyebrow">Food</div>
-        <h2 class="h-md">Targets that learn what you really burn.</h2>
-        <p class="body-lg">Log by search, barcode or your own recipes. Onday watches your weight trend and food, works out your real energy use, and suggests a new target when it's time.</p>
-        <ul class="ticks">
-          <li>Import any recipe from a link</li>
-          <li>Vitamins and minerals, not just macros</li>
-          <li>Never below a safe calorie floor</li>
-        </ul>
-      </div>
-      <div class="grow shot-panel tint-teal"><div class="phone sm"><img src="/img/shots/web-food.jpg" alt="The Food log: calories and protein against today&#x27;s targets, with breakfast and lunch logged" width="600" height="1304" loading="lazy" decoding="async"></div></div>
-    </div>
-
-    <div class="row">
-      <div class="grow stack">
-        <div class="eyebrow">Sleep and recovery</div>
-        <h2 class="h-md">Know how you slept. Know what to do about it.</h2>
-        <p class="body-lg">A sleep score from Apple Health, what's helping and hurting it, a bedtime that fits your mornings, and a daily readiness check that tells you when to push and when to go easy.</p>
-      </div>
-      <div class="grow shot-panel tint-indigo"><div class="phone sm"><img src="/img/shots/web-sleep.jpg" alt="Last night&#x27;s sleep: a score of 96 with deep, REM and light sleep" width="600" height="1304" loading="lazy" decoding="async"></div></div>
-    </div>
-
-    <div class="row reverse">
-      <div class="grow stack">
-        <div class="eyebrow">My stack</div>
-        <h2 class="h-md">Everything you take, on time, in one place.</h2>
-        <p class="body-lg">Supplements, hormones, peptides and GLP-1s, scheduled your way. Snap a label to add it, see timing heads-ups, track injection sites and refills. You decide what goes in. Onday never prescribes.</p>
-      </div>
-      <div class="grow shot-panel tint-rose"><div class="phone sm"><img src="/img/shots/4-supps.jpg" alt="My stack: supplements grouped by time of day, with one tap to take them all" width="600" height="1304" loading="lazy" decoding="async"></div></div>
-    </div>
-
-    <div class="row">
-      <div class="grow stack">
-        <div class="eyebrow">Rewards</div>
-        <h2 class="h-md">Good enough, often, beats perfect, rarely.</h2>
-        <p class="body-lg">Hit 80% and your streak lives. Earn Onday points, level up, take on weekly challenges and spend your points on treats you set yourself: new shoes, a massage, a day off.</p>
-      </div>
-      <div class="grow shot-panel tint-amber"><div class="phone sm"><img src="/img/shots/7-rewards.jpg" alt="Rewards: Onday points saved toward treats like running shoes and a sports massage" width="600" height="1304" loading="lazy" decoding="async"></div></div>
-    </div>
-  </div>
-</section>
-
-
-<section id="pricing" class="section" aria-labelledby="pricing-title">
-  <div class="wrap stack center" style="gap:40px">
-    <div class="stack center" style="gap:14px;max-width:640px">
-      <div class="eyebrow">Pricing</div>
-      <h2 id="pricing-title" class="h-lg">Start free. Go Premium when you're hooked.</h2>
-    </div>
-        <div class="grid2" style="width:100%;max-width:920px;text-align:left">
-      <div class="plan">
-        <h3>Free</h3>
-        <div class="price">$0</div>
-        <ul class="ticks">
-          <li>Your plan and daily checklist</li>
-          <li>Streaks, levels and 2 rewards</li>
-          <li>Workout, food and sleep logging</li>
-          <li>My stack and reminders</li>
-          <li>Apple Health and the ring widget</li>
-        </ul>
-      </div>
-      <div class="plan premium">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><h3>Premium</h3></div>
-                        <div class="price">Coming soon <small>price set at launch</small></div>
-                <ul class="ticks">
-          <li>Weight and reps for every set, strength charts</li>
-          <li>Targets that adapt to what you really burn</li>
-          <li>Sleep trends and daily readiness</li>
-          <li>Photo comparisons and every measurement</li>
-          <li>Unlimited items and rewards, all widgets</li>
-        </ul>
-      </div>
-    </div>
-    <p class="muted">Prices are set in the App Store and shown in your currency. Cancel anytime in Settings. <a href="/pricing/">Compare plans</a></p>
-  </div>
-</section>
-
-<section id="learn" class="section light" aria-labelledby="learn-title">
-  <div class="wrap stack" style="gap:40px">
-    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
-      <div class="stack" style="gap:14px;max-width:640px">
-        <div class="eyebrow">Learn</div>
-        <h2 id="learn-title" class="h-lg">The why behind every habit.</h2>
-        <p class="body-lg">Short, plain-English guides with real sources. The same ones you'll find inside the app.</p>
-      </div>
-      <a class="all-link" href="/learn/">All 29 guides →</a>
-    </div>
-    <div class="grid3"><a class="guide-card" href="/learn/one-percent/">
-  <div class="cat cat-nutrition">Nutrition · 2 min</div>
-  <h3>The 1% rule: how fast to lose</h3>
-  <p>Why Onday keeps fat loss to at most 1% of your body weight a week.</p>
-</a><a class="guide-card" href="/learn/effort-rir/">
-  <div class="cat cat-training">Training · 2 min</div>
-  <h3>How hard to push: reps in reserve</h3>
-  <p>Most sets should end a rep or three before failure. Here&#x27;s how to judge it.</p>
-</a><a class="guide-card" href="/learn/eighty-percent/">
-  <div class="cat cat-habits">Habits · 2 min</div>
-  <h3>Why 80% counts</h3>
-  <p>Your streak keeps going at 80%. Here&#x27;s why good enough, often, beats perfect, rarely.</p>
-</a></div>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="faq-title">
-  <div class="wrap narrow stack" style="gap:28px">
-    <h2 id="faq-title" class="h-md">Questions</h2>
-    <div class="faq">
-<details open><summary>When does Onday launch?</summary><p>Soon on the App Store for iPhone, with an Apple Watch app. Join the launch list and we&#x27;ll email you on the day.</p></details>
-<details><summary>Do I need Premium?</summary><p>No. Your plan, daily checklist, streaks, logging and reminders are free. Premium adds smarter coaching, trends and extras.</p></details>
-<details><summary>Is it safe?</summary><p>Plans keep a safe calorie floor and never aim to lose more than 1% of your body weight a week. A short health check switches risky advice off, and Onday never recommends or doses prescription drugs.</p></details>
-<details><summary>What happens to my health data?</summary><p>Apple Health readings stay on your iPhone. We never sell your data or show ads. You can export or delete everything from Settings.</p></details>
-<details><summary>Does it work without an account?</summary><p>Yes. An account is optional and only needed to sync between devices or restore your data.</p></details>
-</div>
-    <p class="muted">More answers on the <a href="/support/">support page</a>.</p>
-  </div>
-</section>
-
-<section style="padding:0 0 112px">
-  <div class="wrap">
-    <div class="cta">
-      <svg width="56" height="56" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="10" fill="none" stroke="#2F7EEA" stroke-width="5.6"/><path d="M14 4 A10 10 0 0 1 24 14" fill="none" stroke="#E99472" stroke-width="5.6"/></svg>
-      <h2>Every day is one more ring. Start yours.</h2>
-      <a class="btn btn-light" href="#join" data-focus-join>Join the launch list</a>
-          </div>
-  </div>
-</section>
-
-</main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="about">
-      <a class="logo" href="/" aria-label="Onday home"><svg width="22" height="22" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="10" fill="none" stroke="#2F7EEA" stroke-width="5.6"/><path d="M14 4 A10 10 0 0 1 24 14" fill="none" stroke="#E99472" stroke-width="5.6"/></svg><span>Onday</span></a>
-      <p>General fitness and nutrition information, not medical advice. Talk to your doctor before starting a new plan.</p>
-      <p>© 2026 JIBE Co.</p>
-    </div>
-    <nav aria-label="Footer">
-      <a href="/features/">Features</a>
-      <a href="/pricing/">Pricing</a>
-      <a href="/learn/">Learn</a>
-      <a href="/press/">Press kit</a>
-      <a href="/support/">Support</a>
-      <a href="/launch-list-privacy/">Launch list privacy</a>
-    </nav>
-  </div>
-</footer>
-<script src="/site.js" defer></script>
 </body>
 </html>

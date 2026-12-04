@@ -4,26 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Open in Onday</title>
+<title>Open in Orza</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body class="centered">
-<!-- On an iPhone with Onday installed, tapping the email link opens the app directly and this page
+<!-- On an iPhone with Orza installed, tapping the email link opens the app directly and this page
      never shows. It's for people who opened the link on a computer, or before installing the app. -->
 <main class="card">
   <img class="mark" src="/img/mark.svg" alt="">
   <h1>Open this link on your iPhone</h1>
-  <p id="why">This link finishes setting up your Onday account, so it needs the app. Open the email on the iPhone where Onday is installed and tap the button there.</p>
-  <a class="button" id="open" href="#" hidden>Open Onday</a>
+  <p id="why">This link finishes setting up your Orza account, so it needs the app. Open the email on the iPhone where Orza is installed and tap the button there.</p>
+  <a class="button" id="open" href="#" hidden>Open Orza</a>
   <small>Links work once and expire after a while. If this one has expired, ask the app for a new email.</small>
+  <small class="help"><a href="/support/">Help and support</a> · support@getorza.app</small>
 </main>
 <script>
   // On an iPhone, offer to open the app directly (in case the link was opened inside another app's browser).
   if (/iPhone|iPad|iPod/.test(navigator.userAgent)) {
     document.getElementById("why").textContent =
-      "If Onday is installed, tap the button to finish in the app. If it isn't installed yet, install it first, then tap the link in the email again.";
+      "If Orza is installed, tap the button to finish in the app. If it isn't installed yet, install it first, then tap the link in the email again.";
     var open = document.getElementById("open");
     open.href = "streaktreat://auth/confirm" + window.location.search;
     open.hidden = false;

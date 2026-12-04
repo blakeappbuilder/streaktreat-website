@@ -4,21 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>You're invited on Onday</title>
+<title>You're invited on Orza</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body class="centered">
-<!-- On an iPhone with Onday installed, an invite link opens the app directly and this page never shows.
+<!-- On an iPhone with Orza installed, an invite link opens the app directly and this page never shows.
      The invite code is in the part after #, which browsers never send to this website. -->
 <main class="card">
   <img class="mark" src="/img/mark.svg" alt="">
   <h1>A friend invited you</h1>
-  <p id="why">Open this link on an iPhone with Onday to join your friend's rivalry or be their accountability partner.</p>
+  <p id="why">Open this link on an iPhone with Orza to join your friend's rivalry or be their accountability partner.</p>
   <p id="code" hidden></p>
-  <a class="button" id="open" href="#" hidden>Open in Onday</a>
-  <small>Don't have Onday yet? It's coming soon to the App Store. Install it, then tap the link again, or type the code in Onday: Rewards → Friends → Have a code?</small>
+  <a class="button" id="open" href="#" hidden>Open in Orza</a>
+  <small>Don't have Orza yet? It's coming soon to the App Store. Install it, then tap the link again, or type the code in Orza: Rewards → Friends → Have a code?</small>
+  <small class="help"><a href="/support/">Help and support</a> · support@getorza.app</small>
 </main>
 <script>
   var code = window.location.hash.replace("#", "").toUpperCase();
@@ -29,7 +30,7 @@
   }
   if (/iPhone|iPad|iPod/.test(navigator.userAgent)) {
     document.getElementById("why").textContent =
-      "If Onday is installed, tap the button to see the invite. If it isn't, install it first, then tap the link again.";
+      "If Orza is installed, tap the button to see the invite. If it isn't, install it first, then tap the link again.";
     var open = document.getElementById("open");
     open.href = "streaktreat://invite" + window.location.hash;
     open.hidden = false;

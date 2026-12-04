@@ -8,7 +8,7 @@
         "components": [
           {
             "/": "/auth/*",
-            "comment": "Links in Onday emails: confirm, reset password, change email"
+            "comment": "Links in Orza emails: confirm, reset password, change email"
           },
           {
             "/": "/share",
