@@ -164,6 +164,12 @@ body.site {
 .tile h3 { font-size: 22px; }
 .tile p { color: var(--text-2); }
 .step-no { font-size: 15px; font-weight: 700; color: var(--primary); }
+/* A tile that is a link (the GLP-1 page's "wherever you are" cards). */
+.site a.link-tile { color: var(--text); transition: border-color .15s; }
+.site a.link-tile:hover { border-color: var(--primary); color: var(--text); }
+/* A small label after a feature line ("Premium", "Premium · 18+"). */
+.tag { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line-strong);
+       color: var(--text-2); font-size: 12px; font-weight: 600; letter-spacing: .2px; white-space: nowrap; vertical-align: 2px; }
 .features { display: flex; flex-direction: column; gap: 96px; }
 .quote { margin: 0; border-style: dashed; border-color: var(--separator); gap: 16px; }
 .quote blockquote { margin: 0; font-size: 18px; color: var(--text-2); }

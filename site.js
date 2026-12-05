@@ -29,7 +29,7 @@
       fetch(form.action, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email: value, company: form.querySelector('[name="company"]').value,
+        body: JSON.stringify({ email: value, list: form.getAttribute("data-list") || undefined, company: form.querySelector('[name="company"]').value,
                                elapsedMs: Date.now() - started })
       }).then(function (response) {
         if (response.ok) {
