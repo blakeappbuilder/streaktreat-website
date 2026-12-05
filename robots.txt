@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /auth/
+Disallow: /share/
+
+Sitemap: https://getorza.app/sitemap.xml
