@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A strength training app that plans every set · Orza</title>
+<meta name="description" content="A workout tracker and strength training planner: sessions built for your gym, the weight and reps for every set, progressive overload, records and strength charts.">
+<link rel="canonical" href="https://getorza.app/strength/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Orza">
+<meta property="og:title" content="A strength training app that plans every set · Orza">
+<meta property="og:description" content="A workout tracker and strength training planner: sessions built for your gym, the weight and reps for every set, progressive overload, records and strength charts.">
+<meta property="og:url" content="https://getorza.app/strength/">
+<meta property="og:image" content="https://getorza.app/img/og/strength.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A strength training app that plans every set · Orza">
+<meta name="twitter:description" content="A workout tracker and strength training planner: sessions built for your gym, the weight and reps for every set, progressive overload, records and strength charts.">
+<meta name="twitter:image" content="https://getorza.app/img/og/strength.jpg">
+<!-- Smart App Banner: set CONFIG['app_store_id'] in scripts/build-website.py at launch. -->
+<meta name="theme-color" content="#0B1320">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://getorza.app/#org", "name": "Orza", "legalName": "JIBE Co.", "url": "https://getorza.app/", "logo": "https://getorza.app/apple-touch-icon.png", "email": "support@getorza.app"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "I'm a beginner. Is this too advanced?", "acceptedAnswer": {"@type": "Answer", "text": "No. Orza picks the exercises and the numbers, and every exercise has a how-to. Start light; the suggestions grow with you."}}, {"@type": "Question", "name": "Can I use my own program?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Edit any day of your plan, save templates, or import a workout from a photo, PDF, spreadsheet or text (Premium, 18+)."}}, {"@type": "Question", "name": "Does it work at home?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Set up a home gym with what you have, from dumbbells to nothing at all, and your sessions use only that."}}, {"@type": "Question", "name": "Pounds or kilograms?", "acceptedAnswer": {"@type": "Answer", "text": "Either, per gym. Plate math and suggested weights follow the plates and machines your gym really has."}}]}]}</script>
+<!-- Visitor counts: none yet (no cookies, no trackers). A privacy-friendly, cookie-free counter can go here later,
+     after the privacy policy says so. -->
+</head>
+<body class="site">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Orza home"><svg width="28" height="28" viewBox="0 0 70.70 70.70" aria-hidden="true"><path fill="#8AB9FF" d="M19.60 60.78Q18.60 62.51 16.62 61.27L16.62 61.27C1.28 50.93 -2.77 30.11 7.58 14.77C17.92 -0.57 38.74 -4.62 54.08 5.73C69.42 16.07 73.47 36.89 63.12 52.23C60.72 55.80 57.65 58.87 54.08 61.27Q52.10 62.51 51.10 60.78L47.60 54.72Q46.60 52.99 48.56 51.71L48.56 51.71C58.62 44.42 60.86 30.35 53.56 20.29C46.27 10.23 32.20 7.99 22.14 15.29C12.08 22.58 9.84 36.65 17.14 46.71C18.53 48.63 20.22 50.32 22.14 51.71Q24.10 52.99 23.10 54.72Z"/><path fill="#FFAA88" d="M25.85 43.50L46.35 43.50Q48.65 43.50 47.35 45.70L36.95 68.90Q35.95 71.10 33.75 70.10L29.95 67.90Q28.35 66.90 28.15 65.30L24.35 45.10Q24.05 43.50 25.85 43.50Z"/></svg><span>Orza</span></a>
+    <nav class="navlinks" aria-label="Main">
+      <a class="hide-sm" href="/features/">Features</a>
+      <a class="hide-sm" href="/glp-1/">GLP-1</a>
+      <a class="hide-sm" href="/pricing/">Pricing</a>
+      <a class="hide-sm" href="/learn/">Learn</a>
+      <a class="hide-sm" href="/support/">Support</a>
+      <a class="btn btn-light" href="/#join">Join the launch list</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap row">
+    <div class="grow">
+      <div class="pill">GET STRONGER</div>
+      <h1 id="hero-title" class="h-xl">Get stronger, one set at a time.</h1>
+      <p class="lead">Workouts built for your gym and schedule, the weight and reps for every set, and records that update themselves. You just lift.</p>
+      <form class="join" id="join-strength" action="https://rcbhvyffuuwjjdtwzonv.supabase.co/functions/v1/waitlist-signup" method="post" data-join data-list="strength" novalidate>
+  <label class="sr-only" for="join-strength-email">Email address</label>
+  <input id="join-strength-email" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="you@example.com">
+  <div class="hp" aria-hidden="true"><label for="join-strength-company">Leave this empty</label><input id="join-strength-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
+  <button class="btn btn-blue" type="submit">Get early access</button>
+</form>
+<div class="join-status ok" role="status" hidden>
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+  <span>You're on the list. We'll email you the day Orza launches.</span>
+</div>
+<div class="join-status err" role="alert" hidden><span></span></div>
+      <div class="fine">
+        <span>Free to start · Premium optional</span>
+        <span aria-hidden="true">·</span>
+        <a href="/launch-list-privacy/">How we use your email</a>      </div>
+    </div>
+    <div class="grow hero-art">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="phone"><img src="/img/shots/5-workout.jpg" alt="The Workout tab: today&#x27;s session done, 4 of 3 workouts this week and the plan&#x27;s other sessions" width="600" height="1304" loading="lazy" decoding="async"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-label="How Orza helps">
+  <div class="wrap features">
+    <div class="row">
+      <div class="grow stack">
+        <div class="eyebrow">Your program</div>
+        <h2 class="h-md">Built for your gym, your days, your time.</h2>
+        <p class="body-lg">Tell Orza what equipment you have, which days you train and how long you&#x27;ve got. It builds your sessions and leaves out anything your gym doesn&#x27;t have.</p>
+        <ul class="ticks"><li>Over 250 exercises, each with a how-to</li><li>45, 60 or 90 minute sessions</li><li>A workout generator when you want something new <span class="tag">Premium</span></li></ul>
+      </div>
+      <div class="grow shot-panel tint-blue"><div class="phone sm"><img src="/img/shots/web-plan-workout.jpg" alt="Plan → Workout: a session for each day of the week, from Lower A (quad focus) to Cardio 30 + Core" width="600" height="1304" loading="lazy" decoding="async"></div></div>
+    </div>
+    <div class="row reverse">
+      <div class="grow stack">
+        <div class="eyebrow">In the gym</div>
+        <h2 class="h-md">The next set, already worked out.</h2>
+        <p class="body-lg">Orza suggests weight and reps from what you did last time and nudges them up as you get stronger. A rest timer runs on your Lock Screen and Apple Watch.</p>
+        <ul class="ticks"><li>Weight and reps for every set, with reps in reserve <span class="tag">Premium</span></li><li>Warm-up sets and plate math <span class="tag">Premium</span></li><li>Snap a machine&#x27;s weight stack to load its weights</li><li>Live heart rate from Apple Watch or a chest strap</li></ul>
+      </div>
+      <div class="grow shot-panel tint-indigo"><div class="phone sm"><img src="/img/shots/5-workout.jpg" alt="The Workout tab: today&#x27;s session done, 4 of 3 workouts this week and the plan&#x27;s other sessions" width="600" height="1304" loading="lazy" decoding="async"></div></div>
+    </div>
+    <div class="row">
+      <div class="grow stack">
+        <div class="eyebrow">Progress</div>
+        <h2 class="h-md">Records that keep themselves.</h2>
+        <p class="body-lg">Every finished workout updates your personal records. See the sets each muscle gets in a week, your key lifts and when progress stalls.</p>
+        <ul class="ticks"><li>Personal records and full workout history</li><li>Strength charts and estimated maxes <span class="tag">Premium</span></li><li>Sets per muscle and push-pull balance</li></ul>
+      </div>
+      <div class="grow shot-panel tint-teal"><div class="phone sm"><img src="/img/shots/web-strength.jpg" alt="Progress → Workout: sets per muscle against the 10–16 sets a week zone, chest to quads" width="600" height="1304" loading="lazy" decoding="async"></div></div>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="learn" class="section light" aria-labelledby="learn-title">
+  <div class="wrap stack" style="gap:40px">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+      <div class="stack" style="gap:14px;max-width:640px">
+        <div class="eyebrow">Learn</div>
+        <h2 id="learn-title" class="h-lg">Short reads to start with.</h2>
+        <p class="body-lg">Plain-English guides with real sources, also inside the app.</p>
+      </div>
+      <a class="all-link" href="/learn/">All guides →</a>
+    </div>
+    <div class="grid3"><a class="guide-card" href="/learn/progressive-overload/">
+  <div class="cat cat-training">Training · 3 min</div>
+  <h3>Progressive overload</h3>
+  <p>Muscles grow when you ask a little more of them over time. Here&#x27;s how.</p>
+</a><a class="guide-card" href="/learn/effort-rir/">
+  <div class="cat cat-training">Training · 2 min</div>
+  <h3>How hard to push: reps in reserve</h3>
+  <p>Most sets should end a rep or three before failure. Here&#x27;s how to judge it.</p>
+</a><a class="guide-card" href="/learn/deloads/">
+  <div class="cat cat-training">Training · 2 min</div>
+  <h3>Deloads</h3>
+  <p>A planned easier week lets fatigue clear so you can keep progressing.</p>
+</a></div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="faq-title">
+  <div class="wrap narrow stack" style="gap:28px">
+    <h2 id="faq-title" class="h-md">Questions</h2>
+    <div class="faq">
+<details open><summary>I&#x27;m a beginner. Is this too advanced?</summary><p>No. Orza picks the exercises and the numbers, and every exercise has a how-to. Start light; the suggestions grow with you.</p></details>
+<details><summary>Can I use my own program?</summary><p>Yes. Edit any day of your plan, save templates, or import a workout from a photo, PDF, spreadsheet or text (Premium, 18+).</p></details>
+<details><summary>Does it work at home?</summary><p>Yes. Set up a home gym with what you have, from dumbbells to nothing at all, and your sessions use only that.</p></details>
+<details><summary>Pounds or kilograms?</summary><p>Either, per gym. Plate math and suggested weights follow the plates and machines your gym really has.</p></details>
+</div>
+    <p class="muted">More answers on the <a href="/support/">support page</a>.</p>
+  </div>
+</section>
+
+<section class="section tight" aria-labelledby="notyou-title">
+  <div class="wrap stack" style="gap:20px">
+    <h2 id="notyou-title" class="h-md">Not quite you?</h2>
+    <div class="chip-links"><a class="chip-link" href="/glp-1/">I&#x27;m on a GLP-1</a><a class="chip-link" href="/start/">I&#x27;m new to tracking food or workouts</a><a class="chip-link" href="/lose-weight/">I want to lose weight and keep it off</a><a class="chip-link" href="/all-in-one/">I&#x27;ve used lots of apps and want it all in one place</a><a class="chip-link" href="/consistency/">I keep starting and falling off</a><a class="chip-link" href="/events/">I&#x27;m training for something: a wedding, a race, a trip</a><a class="chip-link" href="/therapies/">I&#x27;m on hormones, TRT or peptides</a><a class="chip-link" href="/sleep/">I want to sleep and recover better</a><a class="chip-link" href="/shift-work/">I work shifts or nights</a><a class="chip-link" href="/features/">Just show me everything</a></div>
+  </div>
+</section>
+
+<section style="padding:0 0 112px" aria-labelledby="join-title">
+  <div class="wrap">
+    <div class="cta">
+      <svg width="56" height="56" viewBox="0 0 70.70 70.70" aria-hidden="true"><path fill="#8AB9FF" d="M19.60 60.78Q18.60 62.51 16.62 61.27L16.62 61.27C1.28 50.93 -2.77 30.11 7.58 14.77C17.92 -0.57 38.74 -4.62 54.08 5.73C69.42 16.07 73.47 36.89 63.12 52.23C60.72 55.80 57.65 58.87 54.08 61.27Q52.10 62.51 51.10 60.78L47.60 54.72Q46.60 52.99 48.56 51.71L48.56 51.71C58.62 44.42 60.86 30.35 53.56 20.29C46.27 10.23 32.20 7.99 22.14 15.29C12.08 22.58 9.84 36.65 17.14 46.71C18.53 48.63 20.22 50.32 22.14 51.71Q24.10 52.99 23.10 54.72Z"/><path fill="#FFAA88" d="M25.85 43.50L46.35 43.50Q48.65 43.50 47.35 45.70L36.95 68.90Q35.95 71.10 33.75 70.10L29.95 67.90Q28.35 66.90 28.15 65.30L24.35 45.10Q24.05 43.50 25.85 43.50Z"/></svg>
+      <h2 id="join-title">Good days add up. Start yours.</h2>
+      <form class="join" id="join-strength-end" action="https://rcbhvyffuuwjjdtwzonv.supabase.co/functions/v1/waitlist-signup" method="post" data-join data-list="strength" novalidate>
+  <label class="sr-only" for="join-strength-end-email">Email address</label>
+  <input id="join-strength-end-email" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="you@example.com">
+  <div class="hp" aria-hidden="true"><label for="join-strength-end-company">Leave this empty</label><input id="join-strength-end-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
+  <button class="btn btn-blue" type="submit">Get early access</button>
+</form>
+<div class="join-status ok" role="status" hidden>
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+  <span>You're on the list. We'll email you the day Orza launches.</span>
+</div>
+<div class="join-status err" role="alert" hidden><span></span></div>
+      <div class="muted">One email when Orza launches. <a href="/launch-list-privacy/">How we use your email</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="about">
+      <a class="logo" href="/" aria-label="Orza home"><svg width="22" height="22" viewBox="0 0 70.70 70.70" aria-hidden="true"><path fill="#8AB9FF" d="M19.60 60.78Q18.60 62.51 16.62 61.27L16.62 61.27C1.28 50.93 -2.77 30.11 7.58 14.77C17.92 -0.57 38.74 -4.62 54.08 5.73C69.42 16.07 73.47 36.89 63.12 52.23C60.72 55.80 57.65 58.87 54.08 61.27Q52.10 62.51 51.10 60.78L47.60 54.72Q46.60 52.99 48.56 51.71L48.56 51.71C58.62 44.42 60.86 30.35 53.56 20.29C46.27 10.23 32.20 7.99 22.14 15.29C12.08 22.58 9.84 36.65 17.14 46.71C18.53 48.63 20.22 50.32 22.14 51.71Q24.10 52.99 23.10 54.72Z"/><path fill="#FFAA88" d="M25.85 43.50L46.35 43.50Q48.65 43.50 47.35 45.70L36.95 68.90Q35.95 71.10 33.75 70.10L29.95 67.90Q28.35 66.90 28.15 65.30L24.35 45.10Q24.05 43.50 25.85 43.50Z"/></svg><span>Orza</span></a>
+      <p class="tagline">Good days add up.</p>
+      <p>General fitness and nutrition information, not medical advice. Talk to your doctor before starting a new plan.</p>
+      <p>© 2026 JIBE Co.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/features/">Features</a>
+      <a href="/#for-you">Find what fits you</a>
+      <a href="/glp-1/">On a GLP-1</a>
+      <a href="/pricing/">Pricing</a>
+      <a href="/learn/">Learn</a>
+      <a href="/press/">Press kit</a>
+      <a href="/support/">Support</a>
+      <a href="/launch-list-privacy/">Launch list privacy</a>
+    </nav>
+  </div>
+</footer>
+<script src="/site.js" defer></script>
+</body>
+</html>

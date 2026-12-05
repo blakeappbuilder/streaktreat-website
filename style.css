@@ -167,6 +167,23 @@ body.site {
 /* A tile that is a link (the GLP-1 page's "wherever you are" cards). */
 .site a.link-tile { color: var(--text); transition: border-color .15s; }
 .site a.link-tile:hover { border-color: var(--primary); color: var(--text); }
+/* "What brings you to Orza?" (home) and "Not quite you?" (group pages). */
+.choice { position: relative; padding-right: 56px; }
+.choice h3 { font-size: 20px; }
+.choice-go { position: absolute; right: 24px; top: 26px; color: var(--primary); font-size: 22px; transition: transform .15s; }
+.site a.choice:hover .choice-go { transform: translateX(4px); }
+.more-choices { margin-top: -12px; }
+.more-choices summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px;
+                        border: 1px solid var(--line-strong); border-radius: 999px; font-weight: 600; color: var(--text); }
+.more-choices summary::-webkit-details-marker { display: none; }
+.more-choices summary::after { content: "+"; color: var(--primary); }
+.more-choices[open] summary::after { content: "\2212"; }
+.more-choices .choices { margin-top: 20px; }
+.center-text { text-align: center; margin: 0; }
+.chip-links { display: flex; flex-wrap: wrap; gap: 10px; }
+.site a.chip-link { padding: 10px 16px; border: 1px solid var(--line-strong); border-radius: 999px; color: var(--text);
+                    font-size: 15px; transition: border-color .15s; }
+.site a.chip-link:hover { border-color: var(--primary); }
 /* A small label after a feature line ("Premium", "Premium · 18+"). */
 .tag { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line-strong);
        color: var(--text-2); font-size: 12px; font-weight: 600; letter-spacing: .2px; white-space: nowrap; vertical-align: 2px; }
